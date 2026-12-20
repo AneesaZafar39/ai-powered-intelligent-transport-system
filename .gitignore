@@ -1,0 +1,29 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+**/build/
+*.workspace.xml
+Dashboard _results/
+README_CLEANED.md
+README_TEAM_HANDOVER.md.docx
+استخدام AI/
+
+# Previous-team handover and presentation files
+Prototype/Smart_Passenger_Monitor_ESP32.zip
+Prototype/WFEO_QUANTIX_Wokwi_60s.mp4
+Prototype/WFEO_Smart_Passenger_Monitor_FINAL.docx
+Prototype/WFEO_Smart_Passenger_Monitor_FINAL.pdf
+Prototype/wokwi_invalid_exit_red_led.png
+ml_results/README_ML_HANDOVER.md.docx
+
+# Prototype source retained locally pending attribution review
+Prototype/
